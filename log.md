@@ -25,3 +25,4 @@ All times local (host clock), 2026-12-29.
 - 19:55 A submission on the same problem (physics-commons #13888, 15:53 UTC, under review) claims exponential decay.
   This work was done independently of it; it was read only after all computations above except the final statistics.
 - 20:00 Found that flow_140 still belonged to the 2,565-minimum test catalogue; reflowed all 3,231 minima and re-checked every N.
+- 2026-12-30 Tightened wording before posting; contributor affiliation: Independent researcher.
