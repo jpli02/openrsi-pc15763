@@ -1,0 +1,6 @@
+N=121 round=0 hops=20000 total=302 new=17 wall=19.2s
+N=121 round=1 hops=20000 total=320 new=18 wall=19.3s
+N=121 round=2 hops=20000 total=326 new=6 wall=19.3s
+N=121 round=3 hops=20000 total=330 new=4 wall=19.9s
+N=121 round=4 hops=20000 total=334 new=4 wall=19.5s
+N=121 round=5 hops=20000 total=335 new=1 wall=19.7s

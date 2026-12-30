@@ -1,0 +1,2 @@
+# N=12 rtol=1e-08 gswitch=1e-06 ; idx E1 hits | flow: E0 I2 t_end acc rej status polish_it gmax | lbfgs: E0 I2 it gmax
+0 49.1652530576288 20000 -21.6061452304449 94.58291522827 0 0 0 0 4 3.19e-12 -21.6061452304449 94.58291522827 4 3.2e-12

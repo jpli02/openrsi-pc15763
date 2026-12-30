@@ -1,0 +1,4 @@
+N=113 s=1 newstarts=20000 seed=20261229 failed=0 distinct=101 singletons=11 doubletons=9 Emin=5721.824978027080 wall=21.3s
+N=113 s=1 newstarts=20000 seed=20261229 failed=0 distinct=111 singletons=14 doubletons=9 Emin=5721.824978027080 wall=20.8s
+N=113 s=1 newstarts=40000 seed=20261229 failed=0 distinct=117 singletons=8 doubletons=9 Emin=5721.824978027080 wall=41.3s
+N=113 s=1 newstarts=80000 seed=20261229 failed=0 distinct=122 singletons=8 doubletons=5 Emin=5721.824978027080 wall=81.3s

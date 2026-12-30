@@ -1,0 +1,15 @@
+N=130 round=0 hops=20000 total=682 new=38 wall=22.5s
+N=130 round=1 hops=20000 total=717 new=35 wall=23.1s
+N=130 round=2 hops=20000 total=744 new=27 wall=23.3s
+N=130 round=3 hops=20000 total=772 new=28 wall=23.4s
+N=130 round=4 hops=20000 total=796 new=24 wall=24.0s
+N=130 round=5 hops=20000 total=811 new=15 wall=25.0s
+N=130 round=6 hops=20000 total=821 new=10 wall=26.2s
+N=130 round=7 hops=20000 total=835 new=14 wall=26.2s
+N=130 round=8 hops=20000 total=849 new=14 wall=26.0s
+N=130 round=9 hops=20000 total=867 new=18 wall=25.8s
+N=130 round=10 hops=20000 total=882 new=15 wall=25.9s
+N=130 round=11 hops=20000 total=894 new=12 wall=26.1s
+N=130 round=12 hops=20000 total=904 new=10 wall=26.8s
+N=130 round=13 hops=20000 total=914 new=10 wall=26.8s
+N=130 round=14 hops=20000 total=919 new=5 wall=26.2s

@@ -1,0 +1,12 @@
+# Hessian/gradient checks: completed E_1 catalogues (random sample of up to 60 + 50 lowest per N)
+s=1 N=60 M=6 checked=6 not_minimum=0 max_grad=7.58e-11 max|zero_eig|=1.80e-12 min_positive_eig=4.134e-02 min_energy_gap=4.699e-03
+s=1 N=80 M=11 checked=11 not_minimum=0 max_grad=9.32e-11 max|zero_eig|=1.20e-12 min_positive_eig=6.777e-02 min_energy_gap=2.664e-03
+s=1 N=100 M=66 checked=66 not_minimum=0 max_grad=9.50e-11 max|zero_eig|=3.75e-12 min_positive_eig=1.986e-02 min_energy_gap=1.677e-05
+s=1 N=110 M=124 checked=85 not_minimum=0 max_grad=9.73e-11 max|zero_eig|=4.24e-12 min_positive_eig=9.061e-03 min_energy_gap=1.818e-05
+s=1 N=120 M=306 checked=96 not_minimum=0 max_grad=9.39e-11 max|zero_eig|=2.60e-12 min_positive_eig=5.822e-02 min_energy_gap=4.566e-07
+s=1 N=130 M=919 checked=102 not_minimum=0 max_grad=9.68e-11 max|zero_eig|=2.15e-12 min_positive_eig=3.715e-02 min_energy_gap=5.512e-08
+s=1 N=140 M=3231 checked=107 not_minimum=0 max_grad=9.70e-11 max|zero_eig|=1.47e-12 min_positive_eig=3.495e-02 min_energy_gap=7.433e-08
+s=1 N=149 M=7509 checked=108 not_minimum=0 max_grad=9.44e-11 max|zero_eig|=1.13e-12 min_positive_eig=7.818e-02 min_energy_gap=5.546e-09
+s=1 N=150 M=9074 checked=108 not_minimum=0 max_grad=9.80e-11 max|zero_eig|=1.72e-12 min_positive_eig=8.342e-02 min_energy_gap=4.475e-10
+# integrator convergence: rtol 1e-8/gswitch 1e-6 vs rtol 1e-10/gswitch 1e-7
+N=72: 5 minima, 0 endpoints changed; N=105: 100 minima, 0 changed; N=120: 200 minima, 1 changed; N=150: 500 minima, 0 changed

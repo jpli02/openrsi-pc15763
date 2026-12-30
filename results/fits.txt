@@ -1,0 +1,25 @@
+E0 minimum confirmed: flow 140, direct search 141, Zenodo 141 of 141 N
+N with f<0.01: 29 (0.0000, k=0/1), 120 (0.0065, k=2/306), 122 (0.0094, k=4/426)
+N with f_lbfgs<0.01: 29 (0.0000), 105 (0.0094), 120 (0.0065), 122 (0.0094)
+N>= 30 exp   ln f = a - c N: a=0.392+-0.195 slope=-0.02587+-0.00202 RSS=71.93 AIC=-58.9
+N>= 30 power ln f = a - p ln N: a=7.204+-0.698 slope=-2.07213+-0.15755 RSS=69.60 AIC=-62.9
+N>= 30 growth: ln M1 slope=0.0737+-0.0015  ln k slope=0.0479+-0.0023
+N>= 50 exp   ln f = a - c N: a=0.189+-0.288 slope=-0.02410+-0.00276 RSS=64.92 AIC=-40.6
+N>= 50 power ln f = a - p ln N: a=8.371+-1.155 slope=-2.32327+-0.25274 RSS=61.93 AIC=-45.4
+N>= 50 growth: ln M1 slope=0.0819+-0.0015  ln k slope=0.0578+-0.0029
+N>= 70 exp   ln f = a - c N: a=-0.191+-0.458 slope=-0.02096+-0.00407 RSS=57.92 AIC=-23.2
+N>= 70 power ln f = a - p ln N: a=8.506+-1.988 slope=-2.35243+-0.42468 RSS=55.73 AIC=-26.3
+N>= 70 growth: ln M1 slope=0.0908+-0.0013  ln k slope=0.0698+-0.0040
+N>= 90 exp   ln f = a - c N: a=-1.019+-0.762 slope=-0.01432+-0.00629 RSS=44.09 AIC=-15.8
+N>= 90 power ln f = a - p ln N: a=6.060+-3.521 slope=-1.84174+-0.73672 RSS=43.37 AIC=-16.8
+N>= 90 growth: ln M1 slope=0.0950+-0.0015  ln k slope=0.0807+-0.0062
+N>=110 exp   ln f = a - c N: a=-6.056+-1.374 slope=0.02301+-0.01052 RSS=24.79 AIC=-16.6
+N>=110 power ln f = a - p ln N: a=-17.089+-6.640 slope=2.88381+-1.36514 RSS=24.98 AIC=-16.3
+N>=110 growth: ln M1 slope=0.0976+-0.0025  ln k slope=0.1206+-0.0104
+window N 30-49: median f=0.7500 geomean=0.6039 min=0.2000 max=1.0000
+window N 50-69: median f=0.3333 geomean=0.3311 min=0.1250 max=1.0000
+window N 70-89: median f=0.1667 geomean=0.1719 min=0.0417 max=0.6667
+window N 90-109: median f=0.1485 geomean=0.1265 min=0.0283 max=0.2963
+window N 110-129: median f=0.0302 geomean=0.0335 min=0.0065 max=0.1900
+window N 130-150: median f=0.0726 geomean=0.0640 min=0.0120 max=0.2278
+window N 150-150: median f=0.0752 geomean=0.0752 min=0.0752 max=0.0752

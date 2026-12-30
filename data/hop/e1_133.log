@@ -1,0 +1,10 @@
+N=133 round=0 hops=20000 total=910 new=86 wall=25.8s
+N=133 round=1 hops=20000 total=975 new=65 wall=28.8s
+N=133 round=2 hops=20000 total=1022 new=47 wall=27.8s
+N=133 round=3 hops=20000 total=1060 new=38 wall=26.7s
+N=133 round=4 hops=20000 total=1080 new=20 wall=25.9s
+N=133 round=5 hops=20000 total=1101 new=21 wall=27.8s
+N=133 round=6 hops=20000 total=1122 new=21 wall=26.7s
+N=133 round=7 hops=20000 total=1135 new=13 wall=26.4s
+N=133 round=8 hops=20000 total=1155 new=20 wall=27.1s
+N=133 round=9 hops=20000 total=1162 new=7 wall=27.3s

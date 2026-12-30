@@ -1,0 +1,3 @@
+N=111 round=0 hops=20000 total=98 new=3 wall=13.6s
+N=111 round=1 hops=20000 total=100 new=2 wall=14.0s
+N=111 round=2 hops=20000 total=100 new=0 wall=14.0s

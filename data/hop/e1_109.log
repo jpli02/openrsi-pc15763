@@ -1,0 +1,6 @@
+N=109 round=0 hops=20000 total=121 new=2 wall=18.1s
+N=109 round=1 hops=20000 total=125 new=4 wall=17.2s
+N=109 round=2 hops=20000 total=128 new=3 wall=18.0s
+N=109 round=3 hops=20000 total=130 new=2 wall=17.5s
+N=109 round=4 hops=20000 total=133 new=3 wall=16.3s
+N=109 round=5 hops=20000 total=133 new=0 wall=16.2s

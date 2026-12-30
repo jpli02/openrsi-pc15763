@@ -1,0 +1,12 @@
+zenodo/
+.venv/
+sphmin
+sphmin_hop
+data/*.bin
+data/hop/*.bin
+data/*.tmp
+data/hop/*.tmp
+data/t_*
+data/t0_*
+data/f_*
+data/contrib_now.json

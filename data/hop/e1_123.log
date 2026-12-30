@@ -1,0 +1,5 @@
+N=123 round=0 hops=20000 total=378 new=15 wall=24.4s
+N=123 round=1 hops=20000 total=395 new=17 wall=26.1s
+N=123 round=2 hops=20000 total=406 new=11 wall=26.1s
+N=123 round=3 hops=20000 total=416 new=10 wall=25.3s
+N=123 round=4 hops=20000 total=419 new=3 wall=25.0s

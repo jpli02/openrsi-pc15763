@@ -1,0 +1,10 @@
+N=126 round=0 hops=20000 total=672 new=33 wall=23.9s
+N=126 round=1 hops=20000 total=698 new=26 wall=24.3s
+N=126 round=2 hops=20000 total=727 new=29 wall=24.6s
+N=126 round=3 hops=20000 total=745 new=18 wall=25.0s
+N=126 round=4 hops=20000 total=758 new=13 wall=24.7s
+N=126 round=5 hops=20000 total=769 new=11 wall=25.3s
+N=126 round=6 hops=20000 total=782 new=13 wall=25.3s
+N=126 round=7 hops=20000 total=793 new=11 wall=25.4s
+N=126 round=8 hops=20000 total=810 new=17 wall=25.5s
+N=126 round=9 hops=20000 total=815 new=5 wall=25.4s

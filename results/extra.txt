@@ -1,0 +1,4 @@
+N 10-59: minima 103 (random starts only 103); endpoint differs flow/L-BFGS 0 (0.000); reaches ground state flow 52 L-BFGS 52; completion raised f at 0 N, lowered at 0 N
+N 60-99: minima 624 (random starts only 618); endpoint differs flow/L-BFGS 24 (0.038); reaches ground state flow 106 L-BFGS 109; completion raised f at 1 N, lowered at 4 N
+N 100-150: minima 72707 (random starts only 38456); endpoint differs flow/L-BFGS 11100 (0.153); reaches ground state flow 5416 L-BFGS 5711; completion raised f at 40 N, lowered at 9 N
+lowest Coulomb minimum does NOT flow to the lowest log minimum at N = 29 (+1.11e-04), 56 (+2.16e-04), 66 (+5.51e-04), 74 (+3.46e-05), 78 (+4.07e-04), 86 (+5.58e-04), 116 (+2.57e-04), 148 (+7.65e-04)
