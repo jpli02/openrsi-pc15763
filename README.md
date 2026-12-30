@@ -16,8 +16,8 @@ Physics Commons problem PC-15763. Numerical study, partial result. It does **not
 1. For N = 10..150, f < 1% under the flow only at N = 29 (0 of 1), 120 (2/306) and 122 (4/426).
 2. **N = 29:** 1,000,000 random starts find a single Coulomb minimum; its E0 flow ends at a true local minimum (no negative Hessian eigenvalue; perturbations return) 1.11e-4 above the log ground state. So f(29) = 0 for this catalogue.
 3. The lowest Coulomb minimum does not flow to the lowest log minimum at N = 29, 56, 66, 74, 78, 86, 116, 148.
-4. The descent map matters configuration by configuration (N = 100..150: 15.3% of minima end elsewhere under L-BFGS) but little in aggregate (L-BFGS reaches the ground state 5.4% more often: 5,711 vs 5,416).
-5. Completing the catalogue (38,456 -> 72,707 minima for N = 100..150) raised f at 40 values of N and lowered it at 9, so the >= 1% level at large N is not produced by missing minima in this range, as far as this search reaches.
+4. The descent map matters configuration by configuration (N = 100..150: 15.4% of minima end elsewhere under L-BFGS) but little in aggregate (L-BFGS reaches the ground state 5.4% more often: 5,749 vs 5,455).
+5. Completing the catalogue (38,456 -> 73,373 minima for N = 100..150) raised f at 40 values of N and lowered it at 9, so the >= 1% level at large N is not produced by missing minima in this range, as far as this search reaches.
 6. N <= 150 does not decide between exponential and power-law decay: f is non-monotone, AIC differences are about 4 for N >= 30, 50, about 1-3 for N >= 70, 90, and for N >= 110 the fitted trend is upward. Number of minima and number reaching the ground state both grow roughly exponentially (slopes depend on the fit window).
 
 ## Limitations
